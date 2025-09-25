@@ -21,17 +21,65 @@
 			remoteGlobalIDString = D1DA4E452E83D834005E5403;
 			remoteInfo = AgileTV;
 		};
+		D1DA4F262E844E0B005E5403 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D1DA4E3E2E83D834005E5403 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1DA4F182E844E0A005E5403;
+			remoteInfo = "AgileTV-tvOS";
+		};
+		D1DA4F302E844E0B005E5403 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D1DA4E3E2E83D834005E5403 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1DA4F182E844E0A005E5403;
+			remoteInfo = "AgileTV-tvOS";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		D1DA4E462E83D834005E5403 /* AgileTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AgileTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D1DA4E532E83D836005E5403 /* AgileTVTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AgileTVTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D1DA4E5D2E83D836005E5403 /* AgileTVUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AgileTVUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1DA4F192E844E0A005E5403 /* AgileTV-tvOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AgileTV-tvOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1DA4F252E844E0B005E5403 /* AgileTV-tvOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AgileTV-tvOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1DA4F2F2E844E0B005E5403 /* AgileTV-tvOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AgileTV-tvOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D1DA4F412E844E5C005E5403 /* Exceptions for "AgileTV" folder in "AgileTV-tvOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AgileTVApp.swift,
+				Coordinator/AppCoordinator.swift,
+				Data/APIClient/APIClient.swift,
+				Data/DataSources/NetworkDataSource.swift,
+				Data/DTO/RepositoryDTO.swift,
+				Data/DTO/UserDTO.swift,
+				Data/Errors/DataSourceError.swift,
+				Data/Repositories/APIRepository.swift,
+				DI/DIContainer.swift,
+				Domain/Entities/Repository.swift,
+				Domain/Entities/User.swift,
+				Domain/UseCases/GetRepositoriesUseCase.swift,
+				Presentation/ViewModels/ProfileViewModel.swift,
+				Presentation/Views/Components/AvatarView.swift,
+				Presentation/Views/Components/EmptyView.swift,
+				Presentation/Views/Components/RepositoriesView.swift,
+				Presentation/Views/HomeView.swift,
+				Presentation/Views/ProfileView.swift,
+				Presentation/Views/StartView.swift,
+			);
+			target = D1DA4F182E844E0A005E5403 /* AgileTV-tvOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D1DA4E482E83D834005E5403 /* AgileTV */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D1DA4F412E844E5C005E5403 /* Exceptions for "AgileTV" folder in "AgileTV-tvOS" target */,
+			);
 			path = AgileTV;
 			sourceTree = "<group>";
 		};
@@ -43,6 +91,21 @@
 		D1DA4E602E83D836005E5403 /* AgileTVUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AgileTVUITests;
+			sourceTree = "<group>";
+		};
+		D1DA4F1A2E844E0A005E5403 /* AgileTV-tvOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "AgileTV-tvOS";
+			sourceTree = "<group>";
+		};
+		D1DA4F282E844E0B005E5403 /* AgileTV-tvOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "AgileTV-tvOSTests";
+			sourceTree = "<group>";
+		};
+		D1DA4F322E844E0B005E5403 /* AgileTV-tvOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "AgileTV-tvOSUITests";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +132,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D1DA4F162E844E0A005E5403 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F222E844E0B005E5403 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F2C2E844E0B005E5403 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +162,9 @@
 				D1DA4E482E83D834005E5403 /* AgileTV */,
 				D1DA4E562E83D836005E5403 /* AgileTVTests */,
 				D1DA4E602E83D836005E5403 /* AgileTVUITests */,
+				D1DA4F1A2E844E0A005E5403 /* AgileTV-tvOS */,
+				D1DA4F282E844E0B005E5403 /* AgileTV-tvOSTests */,
+				D1DA4F322E844E0B005E5403 /* AgileTV-tvOSUITests */,
 				D1DA4E472E83D834005E5403 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +175,9 @@
 				D1DA4E462E83D834005E5403 /* AgileTV.app */,
 				D1DA4E532E83D836005E5403 /* AgileTVTests.xctest */,
 				D1DA4E5D2E83D836005E5403 /* AgileTVUITests.xctest */,
+				D1DA4F192E844E0A005E5403 /* AgileTV-tvOS.app */,
+				D1DA4F252E844E0B005E5403 /* AgileTV-tvOSTests.xctest */,
+				D1DA4F2F2E844E0B005E5403 /* AgileTV-tvOSUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -163,6 +253,74 @@
 			productReference = D1DA4E5D2E83D836005E5403 /* AgileTVUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		D1DA4F182E844E0A005E5403 /* AgileTV-tvOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1DA4F372E844E0B005E5403 /* Build configuration list for PBXNativeTarget "AgileTV-tvOS" */;
+			buildPhases = (
+				D1DA4F152E844E0A005E5403 /* Sources */,
+				D1DA4F162E844E0A005E5403 /* Frameworks */,
+				D1DA4F172E844E0A005E5403 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D1DA4F1A2E844E0A005E5403 /* AgileTV-tvOS */,
+			);
+			name = "AgileTV-tvOS";
+			packageProductDependencies = (
+			);
+			productName = "AgileTV-tvOS";
+			productReference = D1DA4F192E844E0A005E5403 /* AgileTV-tvOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D1DA4F242E844E0B005E5403 /* AgileTV-tvOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1DA4F3A2E844E0B005E5403 /* Build configuration list for PBXNativeTarget "AgileTV-tvOSTests" */;
+			buildPhases = (
+				D1DA4F212E844E0B005E5403 /* Sources */,
+				D1DA4F222E844E0B005E5403 /* Frameworks */,
+				D1DA4F232E844E0B005E5403 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D1DA4F272E844E0B005E5403 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D1DA4F282E844E0B005E5403 /* AgileTV-tvOSTests */,
+			);
+			name = "AgileTV-tvOSTests";
+			packageProductDependencies = (
+			);
+			productName = "AgileTV-tvOSTests";
+			productReference = D1DA4F252E844E0B005E5403 /* AgileTV-tvOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D1DA4F2E2E844E0B005E5403 /* AgileTV-tvOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1DA4F3D2E844E0B005E5403 /* Build configuration list for PBXNativeTarget "AgileTV-tvOSUITests" */;
+			buildPhases = (
+				D1DA4F2B2E844E0B005E5403 /* Sources */,
+				D1DA4F2C2E844E0B005E5403 /* Frameworks */,
+				D1DA4F2D2E844E0B005E5403 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D1DA4F312E844E0B005E5403 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D1DA4F322E844E0B005E5403 /* AgileTV-tvOSUITests */,
+			);
+			name = "AgileTV-tvOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "AgileTV-tvOSUITests";
+			productReference = D1DA4F2F2E844E0B005E5403 /* AgileTV-tvOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +342,17 @@
 						CreatedOnToolsVersion = 26.0.1;
 						TestTargetID = D1DA4E452E83D834005E5403;
 					};
+					D1DA4F182E844E0A005E5403 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					D1DA4F242E844E0B005E5403 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = D1DA4F182E844E0A005E5403;
+					};
+					D1DA4F2E2E844E0B005E5403 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = D1DA4F182E844E0A005E5403;
+					};
 				};
 			};
 			buildConfigurationList = D1DA4E412E83D834005E5403 /* Build configuration list for PBXProject "AgileTV" */;
@@ -203,6 +372,9 @@
 				D1DA4E452E83D834005E5403 /* AgileTV */,
 				D1DA4E522E83D836005E5403 /* AgileTVTests */,
 				D1DA4E5C2E83D836005E5403 /* AgileTVUITests */,
+				D1DA4F182E844E0A005E5403 /* AgileTV-tvOS */,
+				D1DA4F242E844E0B005E5403 /* AgileTV-tvOSTests */,
+				D1DA4F2E2E844E0B005E5403 /* AgileTV-tvOSUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +395,27 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		D1DA4E5B2E83D836005E5403 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F172E844E0A005E5403 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F232E844E0B005E5403 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F2D2E844E0B005E5403 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +446,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D1DA4F152E844E0A005E5403 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F212E844E0B005E5403 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1DA4F2B2E844E0B005E5403 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +479,16 @@
 			isa = PBXTargetDependency;
 			target = D1DA4E452E83D834005E5403 /* AgileTV */;
 			targetProxy = D1DA4E5E2E83D836005E5403 /* PBXContainerItemProxy */;
+		};
+		D1DA4F272E844E0B005E5403 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D1DA4F182E844E0A005E5403 /* AgileTV-tvOS */;
+			targetProxy = D1DA4F262E844E0B005E5403 /* PBXContainerItemProxy */;
+		};
+		D1DA4F312E844E0B005E5403 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D1DA4F182E844E0A005E5403 /* AgileTV-tvOS */;
+			targetProxy = D1DA4F302E844E0B005E5403 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -405,6 +629,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -437,6 +662,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -538,6 +764,158 @@
 			};
 			name = Release;
 		};
+		D1DA4F382E844E0B005E5403 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A5686NVKR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dynambi.AgileTV-tvOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.6;
+			};
+			name = Debug;
+		};
+		D1DA4F392E844E0B005E5403 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A5686NVKR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dynambi.AgileTV-tvOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.6;
+			};
+			name = Release;
+		};
+		D1DA4F3B2E844E0B005E5403 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A5686NVKR;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dynambi.AgileTV-tvOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AgileTV-tvOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AgileTV-tvOS";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		D1DA4F3C2E844E0B005E5403 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A5686NVKR;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dynambi.AgileTV-tvOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AgileTV-tvOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AgileTV-tvOS";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		D1DA4F3E2E844E0B005E5403 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A5686NVKR;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dynambi.AgileTV-tvOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = "AgileTV-tvOS";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		D1DA4F3F2E844E0B005E5403 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6A5686NVKR;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dynambi.AgileTV-tvOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = "AgileTV-tvOS";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -573,6 +951,33 @@
 			buildConfigurations = (
 				D1DA4E6E2E83D836005E5403 /* Debug */,
 				D1DA4E6F2E83D836005E5403 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1DA4F372E844E0B005E5403 /* Build configuration list for PBXNativeTarget "AgileTV-tvOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1DA4F382E844E0B005E5403 /* Debug */,
+				D1DA4F392E844E0B005E5403 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1DA4F3A2E844E0B005E5403 /* Build configuration list for PBXNativeTarget "AgileTV-tvOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1DA4F3B2E844E0B005E5403 /* Debug */,
+				D1DA4F3C2E844E0B005E5403 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1DA4F3D2E844E0B005E5403 /* Build configuration list for PBXNativeTarget "AgileTV-tvOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1DA4F3E2E844E0B005E5403 /* Debug */,
+				D1DA4F3F2E844E0B005E5403 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
